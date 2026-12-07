@@ -36,7 +36,7 @@ jobs:
         run: |
           echo ${UPLOAD_URL} > upload-url.txt
       - name: Save upload url
-        uses: actions/upload-artifact@v1
+        uses: actions/upload-artifact@v7
         with:
           name: upload-url
           path: upload-url.txt
@@ -65,7 +65,7 @@ jobs:
           command: build
           args: --release --target x86_64-apple-darwin
       - name: Save apple artifact
-        uses: actions/upload-artifact@v1
+        uses: actions/upload-artifact@v7
         with:
           name: apple-artifact
           path: target/x86_64-apple-darwin/release/commit-msg
@@ -82,7 +82,7 @@ jobs:
           command: build
           args: --release --target x86_64-unknown-linux-gnu
       - name: Save ubuntu artifact
-        uses: actions/upload-artifact@v1
+        uses: actions/upload-artifact@v7
         with:
           name: ubuntu-artifact
           path: target/x86_64-unknown-linux-gnu/release/commit-msg
