@@ -22,7 +22,7 @@ jobs:
     steps:
       - name: Create Release
         id: create_release
-        uses: actions/create-release@v1.0.0
+        uses: actions/create-release@v1.1.4
         env:
           GITHUB_TOKEN: ${{ secrets.TOKEN }}
         with:
@@ -109,7 +109,7 @@ jobs:
         run: echo "::set-output name=upload_url::$(cat upload-url/upload-url.txt)"
       - name: Upload x86_64-apple-darwin Release Asset
         id: upload-x86_64-apple-darwin-release-asset
-        uses: actions/upload-release-asset@v1.0.1
+        uses: actions/upload-release-asset@v1.0.2
         env:
           GITHUB_TOKEN: ${{ secrets.TOKEN }}
         with:
@@ -119,7 +119,7 @@ jobs:
           asset_content_type: application/x-binary
       - name: Upload x86_64-unknown-linux-gnu Release Asset
         id: upload-x86_64-unknown-linux-gnu-release-asset
-        uses: actions/upload-release-asset@v1.0.1
+        uses: actions/upload-release-asset@v1.0.2
         env:
           GITHUB_TOKEN: ${{ secrets.TOKEN }}
         with:
