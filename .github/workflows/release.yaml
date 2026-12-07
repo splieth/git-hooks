@@ -93,15 +93,15 @@ jobs:
     runs-on: ubuntu-18.04
     steps:
       - name: Download upload-url
-        uses: actions/download-artifact@v1
+        uses: actions/download-artifact@v8
         with:
           name: upload-url
       - name: Download apple-artifact
-        uses: actions/download-artifact@v1
+        uses: actions/download-artifact@v8
         with:
           name: apple-artifact
       - name: Download ubuntu-artifact
-        uses: actions/download-artifact@v1
+        uses: actions/download-artifact@v8
         with:
           name: ubuntu-artifact
       - name: Read upload url
